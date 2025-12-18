@@ -1,0 +1,1 @@
+print(f"nilai __name__ adalah: '{__name__}'")

@@ -1,0 +1,7 @@
+*.exe
+*.sh
+*.zip
+*.tar.gz
+*.iso
+Miniconda*
+Anaconda*

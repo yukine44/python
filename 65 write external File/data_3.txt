@@ -1,0 +1,4 @@
+human
+pertama
+baris kedua
+baris ketiga
